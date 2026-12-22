@@ -9,7 +9,7 @@
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?logo=googlegemini&logoColor=white)
  
 <p align="center">
-  <img src="assets/preview.png" alt="AI Football Match Analysis preview" width="100%">
+  <img src="assets/preview.png.png" alt="AI Football Match Analysis preview" width="100%">
 </p>
  
 ## ✨ Features
